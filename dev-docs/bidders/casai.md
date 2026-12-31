@@ -131,7 +131,3 @@ CAS.AI supports `bcat`, `badv` and `battr`. It does not support `bapp`.
 ### Privacy
 
 CAS.AI reads the TCF-EU consent string, the US Privacy string and the COPPA flag. It passes the GPP string to the demand partners that accept it.
-
-### User Sync
-
-The adapter supports `redirect` user sync through the Prebid Server `/cookie_sync` endpoint.
